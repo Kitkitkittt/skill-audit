@@ -29,6 +29,12 @@ Start with one writer. Add workers only for disjoint changes or independent expe
 
 The base above is an inspection snapshot, not a permanent working branch. Refresh the actual target branch, current issues, incumbent worker and applicable nested instructions before editing. Preserve unrelated changes and upstream/fork boundaries.
 
+## Upstream-first changes
+
+Before changing audit behavior, trace the [canonical contract](skills/skill-audit/SKILL.md), [static checker](skills/skill-audit/scripts/audit.py), and [trigger fixtures](skills/skill-audit/evals/evals.json). Reproduce nontrivial failures, then inspect the supported upstream harness behavior at the relevant version. Prefer a supported fix or existing capability over a new adapter. Record the upstream source and revision, license and notices, and the local changes for reused code.
+
+Preserve the frozen contract and its safeguards. Use synthetic inputs for fixtures and public concepts for external searches. Keep private skill source, reports, journals, and credentials out of both. Model-backed ablation is a separate, budgeted check, not evidence supplied by a documentation or static check.
+
 ## Execution logic
 
 1. **Recover context.** Read the current issue, work order and last evidence-backed handoff. Keep useful work and the active worker. Record source commit, unresolved criteria and the next action; avoid repeating completed investigation.
